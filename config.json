@@ -1,0 +1,10 @@
+{
+  "output_directory": "ecourts_output",
+  "default_state": "MH",
+  "default_district": "AU",
+  "default_court": "01",
+  "auto_save": true,
+  "date_format": "%d-%m-%Y",
+  "timeout": 30,
+  "retry_attempts": 3
+}
